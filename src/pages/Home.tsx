@@ -1,20 +1,33 @@
-import { useState } from 'react'
-import '../App.css'
+import { Navigation } from '@/sections/Navigation';
+import { WhatsAppButton } from '@/components/WhatsAppButton';
+import { HeroSection } from '@/sections/HeroSection';
+import { ServicosSection } from '@/sections/ServicosSection';
+import { SobreSection } from '@/sections/SobreSection';
+import { DiferenciaisSection } from '@/sections/DiferenciaisSection';
+import { SetoresSection } from '@/sections/SetoresSection';
+import { NormasSection } from '@/sections/NormasSection';
+import { BlogSection } from '@/sections/BlogSection';
+import { CTASection } from '@/sections/CTASection';
+import { ContatoSection } from '@/sections/ContatoSection';
+import { Footer } from '@/sections/Footer';
 
 export default function Home() {
-  const [count, setCount] = useState(0)
-
   return (
     <>
-      <h1>Vite + React</h1>
-      <div className="card">
-        <button onClick={() => setCount((count) => count + 1)}>
-          count is {count}
-        </button>
-        <p>
-          Edit <code>src/App.tsx</code> and save to test HMR
-        </p>
-      </div>
+      <Navigation />
+      <main>
+        <HeroSection />
+        <ServicosSection />
+        <SobreSection />
+        <DiferenciaisSection />
+        <SetoresSection />
+        <NormasSection />
+        <BlogSection />
+        <CTASection />
+        <ContatoSection />
+      </main>
+      <Footer />
+      <WhatsAppButton />
     </>
-  )
+  );
 }
