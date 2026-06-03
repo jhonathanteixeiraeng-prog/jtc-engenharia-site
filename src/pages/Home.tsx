@@ -1,5 +1,6 @@
 import { Navigation } from '@/sections/Navigation';
 import { WhatsAppButton } from '@/components/WhatsAppButton';
+import { BackToTop } from '@/components/BackToTop';
 import { HeroSection } from '@/sections/HeroSection';
 import { ServicosSection } from '@/sections/ServicosSection';
 import { SobreSection } from '@/sections/SobreSection';
@@ -30,6 +31,7 @@ export default function Home() {
       </main>
       <Footer />
       <WhatsAppButton />
+      <BackToTop />
     </>
   );
 }

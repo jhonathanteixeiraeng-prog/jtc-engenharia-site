@@ -26,7 +26,7 @@ export function Footer() {
             <img
               src={logoWhiteDataUri}
               alt="JTC Engenharia"
-              className="h-10 w-auto object-contain"
+              className="h-10 w-auto object-contain" loading="lazy"
             />
             <p className="mt-4 text-gray-400 text-sm font-body leading-relaxed max-w-[280px]">
               Soluções em engenharia elétrica com foco em segurança, qualidade e conformidade normativa.
@@ -70,12 +70,37 @@ export function Footer() {
         </div>
 
         {/* Bottom Bar */}
-        <div className="mt-12 pt-6 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-4">
+        {/* Privacy & LGPD */}
+        <div className="mt-8 text-center">
+          <p className="text-slate-600 text-xs font-body max-w-xl mx-auto leading-relaxed">
+            Ao utilizar este site, você concorda com nossa política de privacidade.
+            Seus dados estão protegidos conforme a LGPD (Lei 13.709/2018).
+          </p>
+          <div className="flex flex-wrap items-center justify-center gap-4 mt-3">
+            <a
+              href="#"
+              onClick={(e) => {
+                e.preventDefault();
+                alert('Política de Privacidade JTC Engenharia\n\n1. Coleta de Dados: Coletamos apenas os dados necessários para atendimento (nome, e-mail, telefone).\n\n2. Uso dos Dados: Seus dados são utilizados exclusivamente para contato comercial e orçamentos.\n\n3. Proteção: Seus dados estão protegidos conforme a LGPD e não são compartilhados com terceiros.\n\n4. Direitos: Você pode solicitar acesso, correção ou exclusão de seus dados a qualquer momento.\n\n5. Contato: Para dúvidas sobre privacidade, envie um e-mail para comercial@jtcengenharia.com');
+              }}
+              className="text-slate-500 text-xs font-body hover:text-orange-brand transition-colors underline"
+            >
+              Política de Privacidade
+            </a>
+            <span className="text-slate-700">|</span>
+            <span className="text-slate-500 text-xs font-body">CNPJ: 31.681.676/0001-11</span>
+            <span className="text-slate-700">|</span>
+            <span className="text-slate-500 text-xs font-body">CREA-AM: 235167</span>
+          </div>
+        </div>
+
+        {/* Copyright */}
+        <div className="mt-8 pt-6 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-4">
           <p className="text-slate-500 text-xs font-body">
             © {new Date().getFullYear()} JTC Engenharia. Todos os direitos reservados.
           </p>
           <p className="text-slate-500 text-xs font-body">
-            Engenharia Elétrica
+            Engenharia Elétrica Industrial e Predial
           </p>
         </div>
       </Container>

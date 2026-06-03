@@ -16,7 +16,7 @@ export function HeroSection() {
         <img
           src="/images/hero-bg.jpg"
           alt="Subestação elétrica industrial"
-          className="w-full h-full object-cover"
+          className="w-full h-full object-cover" loading="lazy"
         />
         {/* Dark blue overlay */}
         <div className="absolute inset-0 bg-blue-deep/75" />
