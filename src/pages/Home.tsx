@@ -7,6 +7,7 @@ import { DiferenciaisSection } from '@/sections/DiferenciaisSection';
 import { SetoresSection } from '@/sections/SetoresSection';
 import { NormasSection } from '@/sections/NormasSection';
 import { BlogSection } from '@/sections/BlogSection';
+import { ClientsSection } from '@/sections/ClientsSection';
 import { CTASection } from '@/sections/CTASection';
 import { ContatoSection } from '@/sections/ContatoSection';
 import { Footer } from '@/sections/Footer';
@@ -23,6 +24,7 @@ export default function Home() {
         <SetoresSection />
         <NormasSection />
         <BlogSection />
+        <ClientsSection />
         <CTASection />
         <ContatoSection />
       </main>
